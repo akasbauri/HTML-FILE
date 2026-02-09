@@ -1,0 +1,80 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+    body{
+    background-color: rgb(27, 207, 27);
+    border: 5px solid rgb(234, 227, 227);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+span{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+.first{
+    width:90vw;
+    height: auto;
+    border: 1px solid white;
+ margin-top: 40px;
+ margin-bottom: 40px;
+   margin-left: 65px;
+   margin-right: 80px;
+   background-color: white;
+   box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Styling form-control Class */
+.form-control {
+ font-size: 40px;         
+}
+
+/* Styling form-control Label */
+.form-control label {
+    display: block;
+    margin-bottom: 20px;
+    font-size:40px ;
+    margin-left: 25px;
+    
+}
+.form-control input,
+.form-control select,
+.form-control textarea {
+    border: 1px solid #777;
+    border-radius: 2px;
+    font-family: inherit;
+    padding: 10px;
+    display: block;
+    width: 95%;
+    margin-left: 25px;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.form-control input[type="radio"],
+.form-control input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+}
+
+/* Styling Button */
+button {
+    background-color: rgb(27, 207, 27);
+    border: 1px solid #777;
+    border-radius: 2px;
+    font-family: inherit;
+    font-size: 21px;
+    display: block;
+    width: 95%;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    margin-left: 25px;
+}
+button:hover{
+    color:white;
+    font-size: 25px;
+}
